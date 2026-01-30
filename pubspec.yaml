@@ -1,0 +1,39 @@
+name: file_vault
+description: "The Vault - A secure personal vault for organizing discoveries, files, and links."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.0.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: any
+  uuid: any
+  hive: any
+  hive_flutter: any
+  file_picker: ^8.0.0
+  url_launcher: ^6.3.2
+  open_filex: ^4.7.0
+  path_provider: ^2.1.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: any
+  hive_generator: any
+  build_runner: any
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon.png"
+  adaptive_icon_background: "#0F0F1E"
+  adaptive_icon_foreground: "assets/icon.png"
